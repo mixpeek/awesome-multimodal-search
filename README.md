@@ -28,7 +28,7 @@ A curated collection of 🔍 libraries, ☁️ platforms, 📖 research, 📊 be
 | **Weaviate** | Vector DB with modules for image, text, and audio embeddings (e.g. CLIP, ImageBind). | [GitHub](https://github.com/weaviate/weaviate) · [Website](https://weaviate.io) |
 | **Towhee** | Multimodal data pipelines with 100+ pretrained models. | [GitHub](https://github.com/towhee-io/towhee) · [Website](https://towhee.io) |
 | **CLIP Retrieval** | Lightweight toolkit to search CLIP-embedded LAION datasets. | [GitHub](https://github.com/rom1504/clip-retrieval) · [Demo](https://clip-retrieval.org) |
-| **VidXP** | Local-first multimodal video indexing and semantic search toolkit with transcript extraction, embeddings, scene-aware search, and Retrieval-Augmented Generation (RAG) support. | [GitHub](https://github.com/grayhatdevelopers/vidxp) |
+| **VidXP** | Local-first multimodal video indexing and semantic search toolkit with transcript extraction, embeddings, scene-aware search. Can be used as a CLI, API and MCP. | [GitHub](https://github.com/grayhatdevelopers/vidxp) |
 | **Qdrant** | Vector database with multimodal search capabilities and filtering. | [GitHub](https://github.com/qdrant/qdrant) · [Website](https://qdrant.tech) |
 | **Milvus** | Open-source vector database for embedding similarity search. | [GitHub](https://github.com/milvus-io/milvus) · [Website](https://milvus.io) |
 | **Vespa** | Real-time search and recommendation engine with multimodal capabilities. | [GitHub](https://github.com/vespa-engine/vespa) · [Website](https://vespa.ai) |
