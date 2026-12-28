@@ -88,6 +88,7 @@ A curated collection of 🔍 libraries, ☁️ platforms, 📖 research, 📊 be
 | **MS COCO** | Image–Text | R@1, R@5, R@10 | BLIP-2 > 80% R@1 |
 | **MSR-VTT** | Video–Text | R@1, R@5 | Marengo > 60% R@1 |
 | **Clotho, AudioCaps** | Audio–Text | mAP@10, R@10 | CLAP ~0.21 mAP |
+| **[VibeBench](https://huggingface.co/datasets/Divi19/vibebench)** | Music–Text | nDCG@10 | 1,831 CC songs, 500 CPCD queries |
 | **Wiki-SS** | Document Screenshots | Top-1 Accuracy | DSE 49% top-1 |
 | **Flickr30k** | Image-Text | R@1, R@5, R@10 | CLIP ~65% R@1 |
 | **MSMARCO** | Text-Image | MRR@10, nDCG@10 | RankFusion ~0.4 MRR |
@@ -123,6 +124,7 @@ A curated collection of 🔍 libraries, ☁️ platforms, 📖 research, 📊 be
 | **Vespa Image Search Tutorial** | Image similarity | [Tutorial](https://docs.vespa.ai/en/tutorials/text-image-search.html) |
 | **ImageBind Zero-Shot Classification** | All modalities | [Colab](https://github.com/facebookresearch/ImageBind/blob/main/notebooks/image-bind-zero-shot.ipynb) |
 | **Haystack Multimodal Pipelines** | Text, Image, Audio | [Tutorial](https://haystack.deepset.ai/tutorials/24_multimedia_retrieval) |
+| **vibe-embed (CPU Music Search)** | Text–Music | [Model](https://huggingface.co/Divi19/vibe-embed) · [Teacher](https://huggingface.co/Divi19/vibe-embed-teacher) · [DOI](https://doi.org/10.5281/zenodo.25727400) |
 
 ---
 
